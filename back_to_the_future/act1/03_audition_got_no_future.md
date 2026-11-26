@@ -60,10 +60,10 @@
 > **I've got no future**  
 > 내겐 미래가 없어  
 > 
-> **I won't be gettin' outta her?**  
+> **I won't be gettin' outta here**  
 > 난 여기서 영영 빠져나가지 못할 거야  
 > 
-> **Seems no matter what I do my dreams are n?ver comin' true...**  
+> **Seems no matter what I do my dreams are never comin' true...**  
 > 무슨 짓을 해도 내 꿈은 절대 이루어지지 않을 것만 같아...  
 > 
 > **Last Update: July, 10th 2026**  

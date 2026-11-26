@@ -59,13 +59,13 @@
 > **Unless have a dream**  
 > 그들이 멋대로 널 규정해 버릴 거야  
 > 
-> **You gotta tak? time to**  
+> **You gotta take time to**  
 > 시간을 들여서라도  
 > 
 > **Be what you can be**  
 > 네가 될 수 있는 최고의 자신이 되어야 해  
 > 
-> **And l?t me remind you**  
+> **And let me remind you**  
 > 그리고 이것만은 기억해 줘  
 > 
 > **You're everything to me**  

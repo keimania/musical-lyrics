@@ -47,10 +47,10 @@
 > **Be the pop sensation?**  
 > 최고의 팝 센세이션이 될 것인가?  
 > 
-> **Everybody knows that?we?used to be?six wives (Six wives)**  
+> **Everybody knows that we used to be six wives (Six wives)**  
 > 모두 알다시피 우린 한때 여섯 명의 아내였지 (여섯 명의 아내)  
 > 
-> **Six wives (Six?wives)**  
+> **Six wives (Six wives)**  
 > 여섯 명의 아내 (여섯 명의 아내)  
 > 
 > **Six wives**  

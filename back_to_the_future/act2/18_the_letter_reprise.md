@@ -39,7 +39,7 @@
 > **On the night that I go back in time, you collapse from plutonium radiation poisoning.**  
 > 제가 시간 여행을 떠나던 바로 그날 밤, 박사님은 플루토늄 방사능 피폭으로 쓰러지시게 됩니다.  
 > 
-> **Pl?ase take whatev?r precautions are necessary to prevent this terrible disaster.**  
+> **Please take whatever precautions are necessary to prevent this terrible disaster.**  
 > 부디 이 끔찍한 재앙을 막을 수 있도록 어떤 예방 조치든 반드시 취해 주십시오.  
 > 
 > **Your friend,**  

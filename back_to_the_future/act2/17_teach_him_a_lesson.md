@@ -72,7 +72,7 @@
 > **I'm gonna find him**  
 > 내 손으로 놈을 찾아내서  
 > 
-> **And wh?n I do (And when you do...)**  
+> **And when I do (And when you do...)**  
 > 덜미를 잡는 그 순간 (형님이 잡으시면...)  
 > 
 > **I'm gonna remind him**  
@@ -84,7 +84,7 @@
 > **I'm gonna**  
 > 내가 아주  
 > 
-> **Teach him a l?sson**  
+> **Teach him a lesson**  
 > 놈에게 뜨거운 맛을 보여주겠어  
 > 
 > **That he'll always forget! ("Never forget"!)**  

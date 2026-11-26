@@ -29,13 +29,13 @@
 > **What are you waitin' for?**  
 > 대체 뭘 망설이고 있는 거야?  
 > 
-> **Pick yourself up?from?the floor**  
+> **Pick yourself up from the floor**  
 > 바닥에서 털고 툭툭 일어나야지  
 > 
-> **If you?don't respect yourself**  
+> **If you don't respect yourself**  
 > 스스로를 존중하지 않는다면  
 > 
-> **You won't get it?from no one else**  
+> **You won't get it from no one else**  
 > 그 누구도 널 존중해 주지 않는 법  
 > 
 > **No shame in workin' hard**  
@@ -71,13 +71,13 @@
 > **You gotta get going or you're never gonna get there**  
 > 출발하지 않으면 목표에 절대 도달할 수 없어  
 > 
-> **And once you g?t movin'**  
+> **And once you get movin'**  
 > 일단 발걸음을 떼기만 하면  
 > 
 > **You'll find some way somehow**  
 > 어떻게든 길을 찾아내게 될 거야  
 > 
-> **And it might as well b? right here right now**  
+> **And it might as well be right here right now**  
 > 그렇다면 바로 지금, 바로 여기서 시작하는 게 좋지 않겠어?  
 > 
 > **Come on boy!**  

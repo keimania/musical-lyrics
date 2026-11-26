@@ -3,434 +3,502 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Musical Lyrics & Translation Library (10 Masterpieces · 262 Songs)</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", sans-serif;
-      background: #0b0c10;
-      color: #f0f0f5;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 40px 20px;
-    }
-    .header {
-      text-align: center;
-      max-width: 880px;
-      margin-bottom: 45px;
-    }
-    .header h1 {
-      font-size: 2.5rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      background: linear-gradient(135deg, #ffffff 0%, #b0b8c8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 12px;
-    }
-    .header p {
-      font-size: 1.05rem;
-      color: #8c95a6;
-      line-height: 1.6;
-    }
-    .cards-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 24px;
-      width: 100%;
-      max-width: 1180px;
-    }
-    .card {
-      background: #131620;
-      border: 1px solid #222736;
-      border-radius: 16px;
-      padding: 28px;
-      text-decoration: none;
-      color: inherit;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
-    }
-    .card-hamilton:hover {
-      border-color: #d4af37;
-      box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
-    }
-    .card-six:hover {
-      border-color: #ff1493;
-      box-shadow: 0 20px 40px rgba(255, 20, 147, 0.2);
-    }
-    .card-bttf:hover {
-      border-color: #ff7700;
-      box-shadow: 0 20px 40px rgba(255, 119, 0, 0.25);
-    }
-    .card-wicked:hover {
-      border-color: #00ff87;
-      box-shadow: 0 20px 40px rgba(0, 255, 135, 0.2);
-    }
-    .card-deh:hover {
-      border-color: #00a8ff;
-      box-shadow: 0 20px 40px rgba(0, 168, 255, 0.2);
-    }
-    .card-heathers:hover {
-      border-color: #ff0055;
-      box-shadow: 0 20px 40px rgba(255, 0, 85, 0.2);
-    }
-    .card-ith:hover {
-      border-color: #ffb800;
-      box-shadow: 0 20px 40px rgba(255, 184, 0, 0.2);
-    }
-    .card-hadestown:hover {
-      border-color: #ff9f1a;
-      box-shadow: 0 20px 40px rgba(255, 159, 26, 0.2);
-    }
-    .card-rent:hover {
-      border-color: #eb2f06;
-      box-shadow: 0 20px 40px rgba(235, 47, 6, 0.2);
-    }
-    .card-lesmis:hover {
-      border-color: #3867d6;
-      box-shadow: 0 20px 40px rgba(56, 103, 214, 0.2);
-    }
-
-    .card-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 12px;
-      display: inline-block;
-    }
-    .card-hamilton .card-tag { color: #d4af37; }
-    .card-six .card-tag { color: #ff1493; }
-    .card-bttf .card-tag { color: #ff7700; }
-    .card-wicked .card-tag { color: #00ff87; }
-    .card-deh .card-tag { color: #00a8ff; }
-    .card-heathers .card-tag { color: #ff0055; }
-    .card-ith .card-tag { color: #ffb800; }
-    .card-hadestown .card-tag { color: #ff9f1a; }
-    .card-rent .card-tag { color: #eb2f06; }
-    .card-lesmis .card-tag { color: #3867d6; }
-
-    .card h2 {
-      font-size: 1.6rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-    .card p {
-      font-size: 0.92rem;
-      color: #9da4b4;
-      line-height: 1.65;
-      margin-bottom: 20px;
-      flex: 1;
-    }
-    .card-stats {
-      display: flex;
-      gap: 16px;
-      padding-top: 16px;
-      border-top: 1px solid #1f2433;
-      font-size: 0.82rem;
-      color: #727a8c;
-    }
-    .stat-val {
-      font-weight: 700;
-      color: #fff;
-    }
-    .card-btn {
-      margin-top: 20px;
-      padding: 12px 18px;
-      border-radius: 8px;
-      text-align: center;
-      font-weight: 700;
-      font-size: 0.9rem;
-      transition: all 0.2s;
-    }
-    .card-hamilton .card-btn {
-      background: rgba(212, 175, 55, 0.12);
-      color: #f5d77f;
-      border: 1px solid rgba(212, 175, 55, 0.35);
-    }
-    .card-hamilton:hover .card-btn {
-      background: #d4af37;
-      color: #000;
-    }
-    .card-six .card-btn {
-      background: rgba(255, 20, 147, 0.12);
-      color: #ff69b4;
-      border: 1px solid rgba(255, 20, 147, 0.35);
-    }
-    .card-six:hover .card-btn {
-      background: #ff1493;
-      color: #fff;
-    }
-    .card-bttf .card-btn {
-      background: rgba(255, 119, 0, 0.12);
-      color: #ffaa55;
-      border: 1px solid rgba(255, 119, 0, 0.35);
-    }
-    .card-bttf:hover .card-btn {
-      background: #ff7700;
-      color: #000;
-    }
-    .card-wicked .card-btn {
-      background: rgba(0, 255, 135, 0.12);
-      color: #00ff87;
-      border: 1px solid rgba(0, 255, 135, 0.35);
-    }
-    .card-wicked:hover .card-btn {
-      background: linear-gradient(135deg, #00ff87 0%, #ff69b4 100%);
-      color: #000;
-      font-weight: 800;
-      border-color: transparent;
-    }
-    .card-deh .card-btn {
-      background: rgba(0, 168, 255, 0.12);
-      color: #00a8ff;
-      border: 1px solid rgba(0, 168, 255, 0.35);
-    }
-    .card-deh:hover .card-btn {
-      background: #00a8ff;
-      color: #000;
-      font-weight: 800;
-    }
-    .card-heathers .card-btn {
-      background: rgba(255, 0, 85, 0.12);
-      color: #ff0055;
-      border: 1px solid rgba(255, 0, 85, 0.35);
-    }
-    .card-heathers:hover .card-btn {
-      background: #ff0055;
-      color: #fff;
-      font-weight: 800;
-    }
-    .card-ith .card-btn {
-      background: rgba(255, 184, 0, 0.12);
-      color: #ffb800;
-      border: 1px solid rgba(255, 184, 0, 0.35);
-    }
-    .card-ith:hover .card-btn {
-      background: #ffb800;
-      color: #000;
-      font-weight: 800;
-    }
-    .card-hadestown .card-btn {
-      background: rgba(255, 159, 26, 0.12);
-      color: #ff9f1a;
-      border: 1px solid rgba(255, 159, 26, 0.35);
-    }
-    .card-hadestown:hover .card-btn {
-      background: #ff9f1a;
-      color: #000;
-      font-weight: 800;
-    }
-    .card-rent .card-btn {
-      background: rgba(235, 47, 6, 0.12);
-      color: #eb2f06;
-      border: 1px solid rgba(235, 47, 6, 0.35);
-    }
-    .card-rent:hover .card-btn {
-      background: #eb2f06;
-      color: #fff;
-      font-weight: 800;
-    }
-    .card-lesmis .card-btn {
-      background: rgba(56, 103, 214, 0.12);
-      color: #3867d6;
-      border: 1px solid rgba(56, 103, 214, 0.35);
-    }
-    .card-lesmis:hover .card-btn {
-      background: #3867d6;
-      color: #fff;
-      font-weight: 800;
-    }
-    .footer {
-      margin-top: 50px;
-      text-align: center;
-      font-size: 0.82rem;
-      color: #555b6a;
-    }
-    @media (max-width: 640px) {
-      body {
-        padding: 24px 16px;
-      }
-      .header {
-        margin-bottom: 30px;
-      }
-      .header h1 {
-        font-size: 1.85rem;
-      }
-      .header p {
-        font-size: 0.92rem;
-      }
-      .cards-container {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-      .card {
-        padding: 22px 20px;
-      }
-      .card h2 {
-        font-size: 1.4rem;
-      }
-      .card-stats {
-        gap: 12px;
-        font-size: 0.78rem;
-      }
-      .card-btn {
-        padding: 12px;
-        font-size: 0.88rem;
-      }
-    }
-  </style>
+  <title>Musical Lyrics & Translation Library · 브로드웨이 & 웨스트엔드 10대 명작 262곡 영한 대역</title>
+  <meta name="description" content="해밀턴, 식스, 백 투 더 퓨처, 위키드, 디어 에반 핸슨, 헤더스, 인 더 하이츠, 하데스타운, 렌트, 레 미제라블 — 10대 명작 뮤지컬 전 262곡 공식 원본 가사 및 1:1 한국어 완역·주석 인터랙티브 웹 아카이브.">
+  <meta property="og:title" content="Musical Lyrics & Translation Library (10 Masterpieces · 262 Songs)">
+  <meta property="og:description" content="브로드웨이 & 웨스트엔드 10대 명작 뮤지컬 전 262곡 영한 대역, 좌우 병렬 보기, 통합 가사 검색, 화자별 파트 강조를 지원하는 인터랙티브 아카이브.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/portal.css">
+  <script>
+    (function(){try{var t=localStorage.getItem('ml_theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();
+  </script>
 </head>
 <body>
-  <div class="header">
-    <h1>🎭 Musical Lyrics & Translation Library</h1>
-    <p>브로드웨이 & 웨스트엔드 대표 10대 명작 뮤지컬 공식 원본 가사 및 한국어 전 262곡 완역 대역 아카이브</p>
-  </div>
 
-  <div class="cards-container">
-    <!-- Hamilton Card -->
-    <a href="./hamilton/index.html" class="card card-hamilton">
-      <div class="card-tag">BROADWAY MASTERPIECE</div>
-      <h2>★ HAMILTON ★</h2>
-      <p>미국 건국의 아버지 알렉산더 해밀턴의 파란만장한 생애와 건국사를 90년대 황금기 힙합과 결합한 퓰리처상 수상 명작. 전 46곡 3,258행 전수 완역 및 사료/라임 주석 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">46</span> 넘버 (2막)</div>
-        <div><span class="stat-val">3,258</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
-      </div>
-      <div class="card-btn">해밀턴 인터랙티브 뷰어 ➔</div>
+  <header class="portal-nav">
+    <a href="./index.html" class="portal-brand">
+      <img src="./assets/favicon.svg" alt="" width="28" height="28">
+      <span>Musical Lyrics Library</span>
     </a>
+    <nav class="nav-actions" aria-label="포털 빠른 도구">
+      <button type="button" class="nav-pill-btn" id="btnRandomSong" title="262곡 중 무작위 추천 넘버 보기">🎲 추천 넘버</button>
+      <button type="button" class="nav-pill-btn" id="portalThemeBtn" title="라이트/다크 모드 전환">☀️ <span>라이트</span></button>
+      <a href="https://github.com/keimania/musical-lyrics" target="_blank" rel="noopener noreferrer" class="nav-pill-btn">GitHub ↗</a>
+    </nav>
+  </header>
 
-    <!-- SIX Card -->
-    <a href="./six/index.html" class="card card-six">
-      <div class="card-tag">WEST END & BROADWAY POP CONCERT</div>
-      <h2>👑 SIX: The Musical</h2>
-      <p>헨리 8세의 여섯 왕비가 팝 디바로 환생하여 펼치는 통쾌한 역사 전복 콘서트! 비욘세, 아델, 니키 미나즈 등 팝 디바 스타일로 무장한 전 11곡 986행 전수 완역 및 튜더 역사 주석 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">11</span> 넘버 (전곡)</div>
-        <div><span class="stat-val">986</span> 행 완역</div>
-        <div><span class="stat-val">6인</span> 퀸 프로필</div>
+  <main class="portal-wrap">
+    <section class="hero">
+      <div class="hero-eyebrow">Broadway & West End Bilingual Archive</div>
+      <h1>Musical Lyrics &amp; Translation Library</h1>
+      <p class="hero-sub">
+        브로드웨이와 웨스트엔드를 대표하는 10대 명작 뮤지컬의 공식 원본 가사, 1:1 한국어 완역, 그리고 역사·음악·라임 해설을 한곳에서 감상하는 인터랙티브 웹 라이브러리입니다.
+      </p>
+
+      <div class="hero-stats" aria-label="아카이브 통계">
+        <div class="hero-stat-pill">🎭 <strong>10</strong> 대 명작</div>
+        <div class="hero-stat-pill">🎵 <strong>262</strong> 개 넘버</div>
+        <div class="hero-stat-pill">📝 <strong>6,860+</strong> 행 1:1 대역</div>
+        <div class="hero-stat-pill">✨ <strong>100%</strong> 무결성 검증</div>
       </div>
-      <div class="card-btn">식스 콘서트 뷰어 ➔</div>
-    </a>
 
-    <!-- Back to the Future Card -->
-    <a href="./back_to_the_future/index.html" class="card card-bttf">
-      <div class="card-tag">OLIVIER AWARD BEST NEW MUSICAL</div>
-      <h2>⚡ BACK TO THE FUTURE</h2>
-      <p>1985년 전설의 SF 명작을 무대 위에 완벽 구현! 드로리안의 시공간 비행, 80년대 신스록과 50년대 두왑, 앨런 실베스트리 스코어와 휴이 루이스 히트곡 전 26곡 1,060행 완역 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">26</span> 넘버 (2막)</div>
-        <div><span class="stat-val">1,060</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
+      <div class="global-search-box" role="search">
+        <div class="global-search-input-wrap">
+          <span class="global-search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="text"
+            id="globalSearchInput"
+            class="global-search-input"
+            placeholder="10개 작품 262곡 통합 검색 — 곡 제목, 캐릭터, 명대사 가사..."
+            autocomplete="off"
+            aria-label="전체 뮤지컬 통합 검색"
+          >
+          <span class="global-search-kbd" id="globalSearchKbd">/ · ⌘K</span>
+          <button type="button" class="global-search-clear" id="globalSearchClear" aria-label="검색어 지우기">✕</button>
+        </div>
+        <div class="search-suggestions" aria-label="추천 검색어">
+          <span>빠른 검색:</span>
+          <button type="button" class="suggestion-chip" data-q="Defying Gravity">Defying Gravity</button>
+          <button type="button" class="suggestion-chip" data-q="My Shot">My Shot</button>
+          <button type="button" class="suggestion-chip" data-q="Seasons of Love">Seasons of Love</button>
+          <button type="button" class="suggestion-chip" data-q="One Day More">One Day More</button>
+          <button type="button" class="suggestion-chip" data-q="Wait for Me">Wait for Me</button>
+          <button type="button" class="suggestion-chip" data-q="혁명">혁명</button>
+        </div>
       </div>
-      <div class="card-btn">백투더퓨처 대시보드 뷰어 ➔</div>
-    </a>
+    </section>
 
-    <!-- Wicked Card -->
-    <a href="./wicked/index.html" class="card card-wicked">
-      <div class="card-tag">CINEMATIC 2-PART MOVIE ADAPTATION</div>
-      <h2>🧙‍♀️ WICKED (위키드 2부작)</h2>
-      <p>존 M. 추 감독 연출, 신시아 에리보 & 아리아나 그란데 주연의 대작 영화 《위키드》(2024) 및 《위키드: 포 굿》(2025) 2부작 전 22곡 완역! 스티븐 슈워츠 작사/작곡 영화 오리지널 신곡 2곡 및 복원 넘버 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">22</span> 넘버 (2부작)</div>
-        <div><span class="stat-val">626</span> 행 완역</div>
-        <div><span class="stat-val">신곡 2곡</span> 포함</div>
+    <!-- Global Search Results -->
+    <section class="search-results-panel" id="searchResultsPanel" aria-live="polite">
+      <div class="search-results-header" id="searchResultsHeader"></div>
+      <div class="search-results-grid" id="searchResultsGrid"></div>
+      <div class="search-more-wrap" id="searchMoreWrap"></div>
+    </section>
+
+    <!-- Random Spotlight Bar -->
+    <section class="spotlight-bar" id="spotlightBar" aria-live="polite">
+      <div class="spotlight-info">
+        <div class="spotlight-label" id="spotlightLabel">🎲 오늘의 추천 넘버</div>
+        <div class="spotlight-title" id="spotlightTitle"></div>
+        <div class="spotlight-quote" id="spotlightQuote"></div>
       </div>
-      <div class="card-btn">위키드 에메랄드 뷰어 ➔</div>
-    </a>
-
-    <!-- Dear Evan Hansen Card -->
-    <a href="./dear_evan_hansen/index.html" class="card card-deh">
-      <div class="card-tag">TONY AWARD BEST MUSICAL</div>
-      <h2>👕 DEAR EVAN HANSEN</h2>
-      <p>벤지 파섹 & 저스틴 폴의 토니상 6관왕 감동 명작! 불안과 고립 속에서 피어난 하얀 거짓말과 우리 모두를 향한 치유와 위로의 메시지. 전 14곡 220행 전수 완역 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">14</span> 넘버 (2막)</div>
-        <div><span class="stat-val">220</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
+      <div class="spotlight-actions">
+        <button type="button" class="nav-pill-btn" id="spotlightRerollBtn">↻ 다른 곡</button>
+        <a href="#" class="spotlight-go-btn" id="spotlightGoBtn">바로 감상 ➔</a>
       </div>
-      <div class="card-btn">디어 에반 핸슨 뷰어 ➔</div>
-    </a>
+    </section>
 
-    <!-- Heathers Card -->
-    <a href="./heathers/index.html" class="card card-heathers">
-      <div class="card-tag">CULT POP ROCK HIT</div>
-      <h2>💄 HEATHERS: The Musical</h2>
-      <p>웨스터버그 고교의 잔혹하고 달콤한 하이틴 다크 코미디 록 뮤지컬! 스포티파이 글로벌 차트를 강타한 틱톡 바이럴 히트곡 전 21곡 119행 전수 완역 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">21</span> 넘버 (2막)</div>
-        <div><span class="stat-val">119</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
+    <!-- Recently Viewed & Bookmarks Shelf -->
+    <section class="personal-shelf" id="personalShelf" aria-label="최근 감상 및 즐겨찾기">
+      <div class="shelf-header">
+        <div class="shelf-tabs">
+          <button type="button" class="shelf-tab active" id="shelfTabRecent">🕒 최근 감상 (0)</button>
+          <button type="button" class="shelf-tab" id="shelfTabBookmarks">★ 즐겨찾기 (0)</button>
+        </div>
+        <button type="button" class="shelf-clear-btn" id="shelfClearBtn">최근 기록 지우기</button>
       </div>
-      <div class="card-btn">헤더스 캔디스토어 뷰어 ➔</div>
-    </a>
+      <div class="shelf-items" id="shelfItems"></div>
+    </section>
 
-    <!-- In the Heights Card -->
-    <a href="./in_the_heights/index.html" class="card card-ith">
-      <div class="card-tag">TONY AWARD BEST MUSICAL</div>
-      <h2>☕ IN THE HEIGHTS</h2>
-      <p>린마누엘 미란다의 신화가 시작된 워싱턴 하이츠의 라틴 힙합 뮤지컬! 살사, 메렝게, 힙합 비트 위에 펼쳐지는 이민자 공동체의 꿈과 희망 전 23곡 110행 완역 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">23</span> 넘버 (2막)</div>
-        <div><span class="stat-val">110</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
+    <!-- Catalog Filter & Sort -->
+    <div class="catalog-toolbar">
+      <div class="filter-pills" role="group" aria-label="작품 카테고리 필터">
+        <button type="button" class="filter-pill active" data-category="all">전체 (10)</button>
+        <button type="button" class="filter-pill" data-category="tony">토니상·퓰리처상</button>
+        <button type="button" class="filter-pill" data-category="westend">웨스트엔드 히트</button>
+        <button type="button" class="filter-pill" data-category="rockpop">힙합·팝·록</button>
+        <button type="button" class="filter-pill" data-category="drama">서사·감동</button>
+        <button type="button" class="filter-pill" data-category="film">영화화 작품</button>
       </div>
-      <div class="card-btn">인더하이츠 바리오 뷰어 ➔</div>
-    </a>
-
-    <!-- Hadestown Card -->
-    <a href="./hadestown/index.html" class="card card-hadestown">
-      <div class="card-tag">TONY AWARD 8 WINS & GRAMMY</div>
-      <h2>🎺 HADESTOWN</h2>
-      <p>오르페우스와 에우리디케의 고대 그리스 신화를 1930년대 대공황 아메리카나 뉴올리언스 재즈/포크로 재해석한 토니상 8관왕 걸작 전 33곡 152행 완역 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">33</span> 넘버 (2막)</div>
-        <div><span class="stat-val">152</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
+      <div class="sort-wrap">
+        <label for="sortSelect">정렬:</label>
+        <select id="sortSelect" class="sort-select">
+          <option value="featured">추천순</option>
+          <option value="songs">넘버 많은 순</option>
+          <option value="lines">가사 분량 순</option>
+          <option value="title">작품명 순</option>
+        </select>
       </div>
-      <div class="card-btn">하데스타운 로드 뷰어 ➔</div>
-    </a>
+    </div>
 
-    <!-- RENT Card -->
-    <a href="./rent/index.html" class="card card-rent">
-      <div class="card-tag">PULITZER & TONY 4 WINS</div>
-      <h2>🎸 RENT</h2>
-      <p>조나단 라슨이 목숨 바쳐 완성한 90년대 뉴욕 이스트 빌리지 청춘들의 뜨거운 찬가! "오직 오늘뿐(No Day But Today)"을 노래하는 불멸의 록 뮤지컬 전 32곡 142행 완역 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">32</span> 넘버 (2막)</div>
-        <div><span class="stat-val">142</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
+    <!-- 10 Musical Cards -->
+    <section class="cards-container" id="cardsContainer" aria-label="수록 뮤지컬 목록">
+
+      <!-- 1. Hamilton -->
+      <article
+        class="card"
+        data-order="1"
+        data-songs="46"
+        data-lines="3258"
+        data-title="해밀턴 Hamilton"
+        data-categories="tony,rockpop,drama"
+        style="--card-accent:#d4af37;--card-accent-light:#99740c;--card-gradient:linear-gradient(90deg,#f5d77f,#d4af37);--card-btn-bg:rgba(212,175,55,0.12);--card-btn-color:#f5d77f;--card-btn-border:rgba(212,175,55,0.35);--card-btn-hover-bg:#d4af37;--card-btn-hover-color:#000;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">BROADWAY MASTERPIECE</span>
+          <span class="card-year">2015 · 토니 11관왕</span>
+        </div>
+        <a href="./hamilton/index.html" class="card-title-link">
+          <h2>★ HAMILTON ★</h2>
+        </a>
+        <div class="card-creator">린마누엘 미란다 (Lin-Manuel Miranda)</div>
+        <p class="card-desc">미국 건국의 아버지 알렉산더 해밀턴의 파란만장한 생애와 건국사를 90년대 황금기 힙합과 결합한 퓰리처상 수상 명작. 전 46곡 3,258행 전수 완역 및 사료·라임 주석 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./hamilton/index.html#song=3">My Shot</a>
+            <a class="track-chip" href="./hamilton/index.html#song=11">Satisfied</a>
+            <a class="track-chip" href="./hamilton/index.html#song=13">Wait for It</a>
+            <a class="track-chip" href="./hamilton/index.html#song=23">Non-Stop</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">46</span> 넘버 (2막)</div>
+          <div><span class="stat-val">3,258</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./hamilton/index.html" class="card-btn">해밀턴 인터랙티브 뷰어 ➔</a>
+      </article>
+
+      <!-- 2. SIX -->
+      <article
+        class="card"
+        data-order="2"
+        data-songs="11"
+        data-lines="975"
+        data-title="식스 SIX"
+        data-categories="westend,rockpop"
+        style="--card-accent:#ff2a9d;--card-accent-light:#c40d6f;--card-gradient:linear-gradient(90deg,#ff2a9d,#ffd700,#38bdf8);--card-btn-bg:rgba(255,42,157,0.12);--card-btn-color:#ff72bf;--card-btn-border:rgba(255,42,157,0.38);--card-btn-hover-bg:#ff2a9d;--card-btn-hover-color:#fff;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">WEST END POP CONCERT</span>
+          <span class="card-year">2017 · 토니 2관왕</span>
+        </div>
+        <a href="./six/index.html" class="card-title-link">
+          <h2>👑 SIX: The Musical</h2>
+        </a>
+        <div class="card-creator">토비 말로 &amp; 루시 모스 (Marlow &amp; Moss)</div>
+        <p class="card-desc">헨리 8세의 여섯 왕비가 팝 디바로 환생하여 펼치는 통쾌한 역사 전복 콘서트! 비욘세, 아델, 에이브릴 라빈 등 팝 디바 모티브의 전 11곡 완역 및 6인 퀸 컬러 테마 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./six/index.html#song=1">Ex-Wives</a>
+            <a class="track-chip" href="./six/index.html#song=4">Don't Lose Ur Head</a>
+            <a class="track-chip" href="./six/index.html#song=8">All You Wanna Do</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">11</span> 넘버 (전곡)</div>
+          <div><span class="stat-val">975</span> 행 완역</div>
+          <div><span class="stat-val">6인</span> 퀸 컬러</div>
+        </div>
+        <a href="./six/index.html" class="card-btn">식스 콘서트 뷰어 ➔</a>
+      </article>
+
+      <!-- 3. Back to the Future -->
+      <article
+        class="card"
+        data-order="3"
+        data-songs="26"
+        data-lines="1034"
+        data-title="백 투 더 퓨처 Back to the Future"
+        data-categories="westend,rockpop,film"
+        style="--card-accent:#ff7a00;--card-accent-light:#c45100;--card-gradient:linear-gradient(90deg,#ff7a00,#ffcc00,#00e5ff);--card-btn-bg:rgba(255,122,0,0.12);--card-btn-color:#ffad5c;--card-btn-border:rgba(255,122,0,0.38);--card-btn-hover-bg:#ff7a00;--card-btn-hover-color:#000;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">OLIVIER BEST NEW MUSICAL</span>
+          <span class="card-year">2020 · 올리비에상</span>
+        </div>
+        <a href="./back_to_the_future/index.html" class="card-title-link">
+          <h2>⚡ BACK TO THE FUTURE</h2>
+        </a>
+        <div class="card-creator">앨런 실베스트리 &amp; 글렌 발라드</div>
+        <p class="card-desc">1985년 전설의 SF 명작을 무대 위에 완벽 구현! 드로리안의 시공간 비행, 80년대 신스록과 50년대 두왑, 앨런 실베스트리 스코어와 휴이 루이스 히트곡 전 26곡 완역 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./back_to_the_future/index.html#song=2">It's Only a Matter of Time</a>
+            <a class="track-chip" href="./back_to_the_future/index.html#song=21">Johnny B. Goode</a>
+            <a class="track-chip" href="./back_to_the_future/index.html#song=23">The Power of Love</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">26</span> 넘버 (2막)</div>
+          <div><span class="stat-val">1,034</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./back_to_the_future/index.html" class="card-btn">백투더퓨처 대시보드 뷰어 ➔</a>
+      </article>
+
+      <!-- 4. Wicked -->
+      <article
+        class="card"
+        data-order="4"
+        data-songs="22"
+        data-lines="626"
+        data-title="위키드 Wicked"
+        data-categories="drama,film"
+        style="--card-accent:#00e67a;--card-accent-light:#008245;--card-gradient:linear-gradient(90deg,#00ff87,#ff69b4);--card-btn-bg:rgba(0,230,122,0.12);--card-btn-color:#00ff87;--card-btn-border:rgba(0,230,122,0.36);--card-btn-hover-bg:linear-gradient(135deg,#00ff87 0%,#ff69b4 100%);--card-btn-hover-color:#000;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">CINEMATIC 2-PART ADAPTATION</span>
+          <span class="card-year">2024–2025 · 2부작</span>
+        </div>
+        <a href="./wicked/index.html" class="card-title-link">
+          <h2>🧙‍♀️ WICKED (위키드 2부작)</h2>
+        </a>
+        <div class="card-creator">스티븐 슈워츠 · 존 M. 추 감독 영화판</div>
+        <p class="card-desc">신시아 에리보 &amp; 아리아나 그란데 주연 영화 《위키드》(2024) 및 《위키드: 포 굿》(2025) 2부작 전 22곡 완역! 영화 오리지널 신곡 2곡 및 무대 복원 넘버, 에메랄드/핑크 듀얼 테마 지원.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./wicked/index.html#song=7">Popular</a>
+            <a class="track-chip" href="./wicked/index.html#song=11">Defying Gravity</a>
+            <a class="track-chip" href="./wicked/index.html#song=19">No Good Deed</a>
+            <a class="track-chip" href="./wicked/index.html#song=22">For Good</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">22</span> 넘버 (2부작)</div>
+          <div><span class="stat-val">626</span> 행 완역</div>
+          <div><span class="stat-val">신곡 2곡</span> 포함</div>
+        </div>
+        <a href="./wicked/index.html" class="card-btn">위키드 에메랄드 뷰어 ➔</a>
+      </article>
+
+      <!-- 5. Dear Evan Hansen -->
+      <article
+        class="card"
+        data-order="5"
+        data-songs="14"
+        data-lines="220"
+        data-title="디어 에반 핸슨 Dear Evan Hansen"
+        data-categories="tony,drama,film"
+        style="--card-accent:#00a8ff;--card-accent-light:#006eb3;--card-gradient:linear-gradient(90deg,#00a8ff,#00d2d3);--card-btn-bg:rgba(0,168,255,0.12);--card-btn-color:#4cc3ff;--card-btn-border:rgba(0,168,255,0.38);--card-btn-hover-bg:#00a8ff;--card-btn-hover-color:#000;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">TONY AWARD BEST MUSICAL</span>
+          <span class="card-year">2016 · 토니 6관왕</span>
+        </div>
+        <a href="./dear_evan_hansen/index.html" class="card-title-link">
+          <h2>👕 DEAR EVAN HANSEN</h2>
+        </a>
+        <div class="card-creator">벤지 파섹 &amp; 저스틴 폴 (Pasek &amp; Paul)</div>
+        <p class="card-desc">불안과 고립 속에서 피어난 하얀 거짓말과 우리 모두를 향한 치유와 위로의 메시지. 벤지 파섹 &amp; 저스틴 폴의 토니상 6관왕 감동 명작 전 14곡 220행 전수 완역 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./dear_evan_hansen/index.html#song=2">Waving Through a Window</a>
+            <a class="track-chip" href="./dear_evan_hansen/index.html#song=8">You Will Be Found</a>
+            <a class="track-chip" href="./dear_evan_hansen/index.html#song=12">Words Fail</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">14</span> 넘버 (2막)</div>
+          <div><span class="stat-val">220</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./dear_evan_hansen/index.html" class="card-btn">디어 에반 핸슨 뷰어 ➔</a>
+      </article>
+
+      <!-- 6. Heathers -->
+      <article
+        class="card"
+        data-order="6"
+        data-songs="21"
+        data-lines="119"
+        data-title="헤더스 Heathers"
+        data-categories="westend,rockpop"
+        style="--card-accent:#ff1e6b;--card-accent-light:#c20045;--card-gradient:linear-gradient(90deg,#ff1e6b,#ff6b9d,#feca57);--card-btn-bg:rgba(255,30,107,0.12);--card-btn-color:#ff669c;--card-btn-border:rgba(255,30,107,0.38);--card-btn-hover-bg:#ff1e6b;--card-btn-hover-color:#fff;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">CULT POP ROCK HIT</span>
+          <span class="card-year">2014 · 웨스트엔드 컬트</span>
+        </div>
+        <a href="./heathers/index.html" class="card-title-link">
+          <h2>💄 HEATHERS: The Musical</h2>
+        </a>
+        <div class="card-creator">로렌스 오키프 &amp; 케빈 머피</div>
+        <p class="card-desc">웨스터버그 고교의 잔혹하고 달콤한 하이틴 다크 코미디 록 뮤지컬! 스포티파이 글로벌 차트와 틱톡을 강타한 바이럴 히트곡 전 21곡 완역 및 풍자 주석 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./heathers/index.html#song=2">Candy Store</a>
+            <a class="track-chip" href="./heathers/index.html#song=6">Dead Girl Walking</a>
+            <a class="track-chip" href="./heathers/index.html#song=11">Seventeen</a>
+            <a class="track-chip" href="./heathers/index.html#song=18">Meant to Be Yours</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">21</span> 넘버 (2막)</div>
+          <div><span class="stat-val">119</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./heathers/index.html" class="card-btn">헤더스 캔디스토어 뷰어 ➔</a>
+      </article>
+
+      <!-- 7. In the Heights -->
+      <article
+        class="card"
+        data-order="7"
+        data-songs="23"
+        data-lines="110"
+        data-title="인 더 하이츠 In the Heights"
+        data-categories="tony,rockpop,film"
+        style="--card-accent:#ffb800;--card-accent-light:#a87000;--card-gradient:linear-gradient(90deg,#ffb800,#ff7f50,#00cec9);--card-btn-bg:rgba(255,184,0,0.12);--card-btn-color:#ffd152;--card-btn-border:rgba(255,184,0,0.38);--card-btn-hover-bg:#ffb800;--card-btn-hover-color:#000;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">TONY AWARD BEST MUSICAL</span>
+          <span class="card-year">2008 · 토니 4관왕</span>
+        </div>
+        <a href="./in_the_heights/index.html" class="card-title-link">
+          <h2>☕ IN THE HEIGHTS</h2>
+        </a>
+        <div class="card-creator">린마누엘 미란다 (Lin-Manuel Miranda)</div>
+        <p class="card-desc">린마누엘 미란다의 신화가 시작된 워싱턴 하이츠의 라틴 힙합 뮤지컬! 살사, 메렝게, 힙합 비트 위에 펼쳐지는 이민자 공동체의 꿈과 희망 전 23곡 완역 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./in_the_heights/index.html#song=1">In the Heights</a>
+            <a class="track-chip" href="./in_the_heights/index.html#song=2">Breathe</a>
+            <a class="track-chip" href="./in_the_heights/index.html#song=7">96,000</a>
+            <a class="track-chip" href="./in_the_heights/index.html#song=12">Blackout</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">23</span> 넘버 (2막)</div>
+          <div><span class="stat-val">110</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./in_the_heights/index.html" class="card-btn">인더하이츠 바리오 뷰어 ➔</a>
+      </article>
+
+      <!-- 8. Hadestown -->
+      <article
+        class="card"
+        data-order="8"
+        data-songs="33"
+        data-lines="152"
+        data-title="하데스타운 Hadestown"
+        data-categories="tony,drama"
+        style="--card-accent:#ff9f1a;--card-accent-light:#b55d00;--card-gradient:linear-gradient(90deg,#ff9f1a,#e55039);--card-btn-bg:rgba(255,159,26,0.12);--card-btn-color:#ffb854;--card-btn-border:rgba(255,159,26,0.38);--card-btn-hover-bg:#ff9f1a;--card-btn-hover-color:#000;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">TONY 8 WINS &amp; GRAMMY</span>
+          <span class="card-year">2019 · 토니 8관왕</span>
+        </div>
+        <a href="./hadestown/index.html" class="card-title-link">
+          <h2>🎺 HADESTOWN</h2>
+        </a>
+        <div class="card-creator">아나이스 미첼 (Anaïs Mitchell)</div>
+        <p class="card-desc">오르페우스와 에우리디케의 고대 그리스 신화를 1930년대 대공황 아메리카나 뉴올리언스 재즈·포크로 재해석한 토니상 8관왕 걸작 전 33곡 완역 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./hadestown/index.html#song=1">Road to Hell</a>
+            <a class="track-chip" href="./hadestown/index.html#song=8">Way Down Hadestown</a>
+            <a class="track-chip" href="./hadestown/index.html#song=15">Wait for Me</a>
+            <a class="track-chip" href="./hadestown/index.html#song=16">Why We Build the Wall</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">33</span> 넘버 (2막)</div>
+          <div><span class="stat-val">152</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./hadestown/index.html" class="card-btn">하데스타운 로드 뷰어 ➔</a>
+      </article>
+
+      <!-- 9. RENT -->
+      <article
+        class="card"
+        data-order="9"
+        data-songs="32"
+        data-lines="142"
+        data-title="렌트 RENT"
+        data-categories="tony,rockpop,film"
+        style="--card-accent:#ff4726;--card-accent-light:#c22404;--card-gradient:linear-gradient(90deg,#ff4726,#f1c40f);--card-btn-bg:rgba(255,71,38,0.12);--card-btn-color:#ff7860;--card-btn-border:rgba(255,71,38,0.38);--card-btn-hover-bg:#ff4726;--card-btn-hover-color:#fff;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">PULITZER &amp; TONY 4 WINS</span>
+          <span class="card-year">1996 · 퓰리처상</span>
+        </div>
+        <a href="./rent/index.html" class="card-title-link">
+          <h2>🎸 RENT</h2>
+        </a>
+        <div class="card-creator">조나단 라슨 (Jonathan Larson)</div>
+        <p class="card-desc">조나단 라슨이 목숨 바쳐 완성한 90년대 뉴욕 이스트 빌리지 청춘들의 뜨거운 찬가! "오직 오늘뿐(No Day But Today)"을 노래하는 불멸의 록 뮤지컬 전 32곡 완역 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./rent/index.html#song=9">Out Tonight</a>
+            <a class="track-chip" href="./rent/index.html#song=18">La Vie Bohème</a>
+            <a class="track-chip" href="./rent/index.html#song=19">Seasons of Love</a>
+            <a class="track-chip" href="./rent/index.html#song=21">Take Me or Leave Me</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">32</span> 넘버 (2막)</div>
+          <div><span class="stat-val">142</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./rent/index.html" class="card-btn">렌트 보헤미안 뷰어 ➔</a>
+      </article>
+
+      <!-- 10. Les Misérables -->
+      <article
+        class="card"
+        data-order="10"
+        data-songs="34"
+        data-lines="224"
+        data-title="레 미제라블 Les Misérables"
+        data-categories="westend,drama,film"
+        style="--card-accent:#4b7bec;--card-accent-light:#244eb0;--card-gradient:linear-gradient(90deg,#4b7bec,#fed330,#eb3b5a);--card-btn-bg:rgba(75,123,236,0.14);--card-btn-color:#82a8ff;--card-btn-border:rgba(75,123,236,0.4);--card-btn-hover-bg:#4b7bec;--card-btn-hover-color:#fff;"
+      >
+        <div class="card-top-row">
+          <span class="card-tag">WEST END LONGEST-RUNNING</span>
+          <span class="card-year">1985 · 세계 4대 뮤지컬</span>
+        </div>
+        <a href="./les_miserables/index.html" class="card-title-link">
+          <h2>🇫🇷 LES MISÉRABLES</h2>
+        </a>
+        <div class="card-creator">클로드 미셸 쇤베르크 &amp; 알랭 부블릴</div>
+        <p class="card-desc">빅토르 위고 원작, 세기를 뛰어넘은 세계 4대 뮤지컬의 불멸의 기념비! 장발장의 구원과 1832년 파리 혁명의 웅장한 대서사시 전 34곡 224행 완역 수록.</p>
+        <div class="card-tracks">
+          <div class="card-tracks-label">대표 넘버 바로가기</div>
+          <div class="track-chips">
+            <a class="track-chip" href="./les_miserables/index.html#song=4">I Dreamed a Dream</a>
+            <a class="track-chip" href="./les_miserables/index.html#song=15">Do You Hear the People Sing?</a>
+            <a class="track-chip" href="./les_miserables/index.html#song=18">One Day More</a>
+            <a class="track-chip" href="./les_miserables/index.html#song=25">Bring Him Home</a>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div><span class="stat-val">34</span> 넘버 (2막)</div>
+          <div><span class="stat-val">224</span> 행 완역</div>
+          <div><span class="stat-val">100%</span> 검증</div>
+        </div>
+        <a href="./les_miserables/index.html" class="card-btn">레 미제라블 혁명 뷰어 ➔</a>
+      </article>
+
+    </section>
+
+    <footer class="portal-footer">
+      <div class="footer-features">
+        <span class="footer-badge">🔍 262곡 통합 가사 검색</span>
+        <span class="footer-badge">📖 줄별·좌우 병렬 보기</span>
+        <span class="footer-badge">🎤 화자별 파트 강조</span>
+        <span class="footer-badge">★ 즐겨찾기 · 최근 감상</span>
+        <span class="footer-badge">☀️ 라이트/다크 테마</span>
+        <span class="footer-badge">⌨️ 키보드 단축키</span>
       </div>
-      <div class="card-btn">렌트 보헤미안 뷰어 ➔</div>
-    </a>
+      <p>Bilingual Musical Archive Collection · Non-commercial Educational &amp; Appreciation Purpose · <a href="https://github.com/keimania/musical-lyrics" target="_blank" rel="noopener noreferrer">GitHub Repository</a></p>
+    </footer>
+  </main>
 
-    <!-- Les Misérables Card -->
-    <a href="./les_miserables/index.html" class="card card-lesmis">
-      <div class="card-tag">WEST END LONGEST-RUNNING</div>
-      <h2>🇫🇷 LES MISÉRABLES</h2>
-      <p>빅토르 위고 원작, 카메론 매킨토시 & 쇤베르크/부블릴의 세기를 뛰어넘은 세계 4대 뮤지컬 불멸의 기념비! 프랑스 대혁명의 웅장한 서사시 전 34곡 224행 완역 수록.</p>
-      <div class="card-stats">
-        <div><span class="stat-val">34</span> 넘버 (2막)</div>
-        <div><span class="stat-val">224</span> 행 완역</div>
-        <div><span class="stat-val">100%</span> 검증</div>
-      </div>
-      <div class="card-btn">레 미제라블 혁명 뷰어 ➔</div>
-    </a>
-  </div>
-
-  <div class="footer">
-    <p>Bilingual Musical Archive Collection · Non-commercial Educational & Appreciation Purpose</p>
-  </div>
+  <script src="./assets/search-index.js" defer></script>
+  <script src="./assets/portal.js" defer></script>
 </body>
 </html>

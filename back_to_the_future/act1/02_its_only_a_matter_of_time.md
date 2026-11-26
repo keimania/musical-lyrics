@@ -75,10 +75,10 @@
 > **Yeah!**  
 > 예!  
 > 
-> **A perfect future, for a shak?r and a mover**  
+> **A perfect future, for a shaker and a mover**  
 > 세상을 뒤흔들 실력자에게 어울리는 완벽한 미래  
 > 
-> **Every note is in its plac? with lots of treble, lots of bass**  
+> **Every note is in its place with lots of treble, lots of bass**  
 > 넘쳐나는 고음과 묵직한 베이스, 모든 음이 제자릴 찾았어  
 > 
 > **I'll rock my future; could it be any cooler?**  

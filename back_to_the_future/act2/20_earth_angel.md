@@ -63,10 +63,10 @@
 > **(Hey, what are you doin'? Hey, place your arms around me!)**  
 > (이봐, 뭐 하는 거야? 어서 내 허리에 팔이나 둘러!)  
 > 
-> **Leave m? alone! Stop it! George!**  
+> **Leave me alone! Stop it! George!**  
 > 날 내버려 둬요! 그만해요! 조지!  
 > 
-> **(Com? on, Lorraine! Quit bein' such a square, huh?)**  
+> **(Come on, Lorraine! Quit bein' such a square, huh?)**  
 > (이러지 마, 로레인! 융통성 없이 굴지 말고 튕기지 마, 응?)  
 > 
 > **Stop it! Let me go!**  

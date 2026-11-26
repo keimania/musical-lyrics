@@ -32,17 +32,17 @@
 > **(Marty exclaims) I...no. Actually they call me Marty...**  
 > (마티 당황하며 외친다) 전... 아니에요. 사실 사람들은 날 마티라고 부르는데...  
 > 
-> **Oh, pleased to?meet?you?Calvin...Marty...Klein...**  
+> **Oh, pleased to meet you Calvin...Marty...Klein...**  
 > 어머, 만나서 반가워 캘빈... 마티... 클라인...  
 > 
 
 ### [로레인 베인스, 앙상블 / Lorraine Baines, Ensemble]
 
 > 
-> **Pretty baby, got?this funny feelin'**  
+> **Pretty baby, got this funny feelin'**  
 > 사랑스러운 그대, 묘한 기분이 차올라요  
 > 
-> **Pretty?baby, I might need some healin'**  
+> **Pretty baby, I might need some healin'**  
 > 예쁜 그대, 어쩌면 치료가 필요할지도 몰라  
 > 
 > **It's getting hotter and it's giving me the chills**  
@@ -72,10 +72,10 @@
 > **When I sit by your side (by your side)**  
 > 네 곁에 나란히 앉아 있을 때면 (네 곁에)  
 > 
-> **I just can't d?scribe (can't describe)**  
+> **I just can't describe (can't describe)**  
 > 도저히 말로는 설명할 수가 없어 (설명 못 해)  
 > 
-> **Feelin' th?se feelings**  
+> **Feelin' these feelings**  
 > 솟구쳐 오르는 이 감정들을  
 > 
 > **I feel (Ah-ah-ah)**  

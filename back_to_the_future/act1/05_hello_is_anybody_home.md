@@ -61,7 +61,7 @@
 > **(spoken)**  
 > (대사)  
 > 
-> **Listen Marty, you shouldn't, uh, waste your time auditioning for these silly events. They'll only bring you rejection and headach?s. Just look at me...**  
+> **Listen Marty, you shouldn't, uh, waste your time auditioning for these silly events. They'll only bring you rejection and headaches. Just look at me...**  
 > 잘 들으렴 마티, 그런 쓸데없는 오디션 따위에 시간 낭비할 필요 없단다. 퇴짜 맞고 골치만 썩일 뿐이지. 날 보렴...  
 > 
 > **(sung)**  
@@ -73,7 +73,7 @@
 > **Big dreams of my own**  
 > 거창한 나만의 꿈 따위도 없지  
 > 
-> **Happy with th? way things are**  
+> **Happy with the way things are**  
 > 지금 있는 그대로의 현실에 만족해  
 > 
 > **Just leave me alone**  

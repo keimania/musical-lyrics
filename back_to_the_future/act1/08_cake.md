@@ -71,10 +71,10 @@
 ### [Verse 3 Ladies / Verse 3 Ladies]
 
 > 
-> **These filtered cigarettes ar? new (so new)**  
+> **These filtered cigarettes are new (so new)**  
 > 새로 나온 이 필터 담배를 보라 (완전 최신형)  
 > 
-> **And ev?n doctors say they're good for you**  
+> **And even doctors say they're good for you**  
 > 의사 선생님들도 건강에 아주 좋다고 추천하지요  
 > 
 > **And there's no question**  

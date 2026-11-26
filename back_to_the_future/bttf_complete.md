@@ -128,10 +128,10 @@
 > **Yeah!**  
 > 예!  
 >
-> **A perfect future, for a shak?r and a mover**  
+> **A perfect future, for a shaker and a mover**  
 > 세상을 뒤흔들 실력자에게 어울리는 완벽한 미래  
 >
-> **Every note is in its plac? with lots of treble, lots of bass**  
+> **Every note is in its place with lots of treble, lots of bass**  
 > 넘쳐나는 고음과 묵직한 베이스, 모든 음이 제자릴 찾았어  
 >
 > **I'll rock my future; could it be any cooler?**  
@@ -292,10 +292,10 @@
 > **I've got no future**  
 > 내겐 미래가 없어  
 >
-> **I won't be gettin' outta her?**  
+> **I won't be gettin' outta here**  
 > 난 여기서 영영 빠져나가지 못할 거야  
 >
-> **Seems no matter what I do my dreams are n?ver comin' true...**  
+> **Seems no matter what I do my dreams are never comin' true...**  
 > 무슨 짓을 해도 내 꿈은 절대 이루어지지 않을 것만 같아...  
 >
 > **Last Update: July, 10th 2026**  
@@ -354,13 +354,13 @@
 > **Unless have a dream**  
 > 그들이 멋대로 널 규정해 버릴 거야  
 >
-> **You gotta tak? time to**  
+> **You gotta take time to**  
 > 시간을 들여서라도  
 >
 > **Be what you can be**  
 > 네가 될 수 있는 최고의 자신이 되어야 해  
 >
-> **And l?t me remind you**  
+> **And let me remind you**  
 > 그리고 이것만은 기억해 줘  
 >
 > **You're everything to me**  
@@ -520,7 +520,7 @@
 > **(spoken)**  
 > (대사)  
 >
-> **Listen Marty, you shouldn't, uh, waste your time auditioning for these silly events. They'll only bring you rejection and headach?s. Just look at me...**  
+> **Listen Marty, you shouldn't, uh, waste your time auditioning for these silly events. They'll only bring you rejection and headaches. Just look at me...**  
 > 잘 들으렴 마티, 그런 쓸데없는 오디션 따위에 시간 낭비할 필요 없단다. 퇴짜 맞고 골치만 썩일 뿐이지. 날 보렴...  
 >
 > **(sung)**  
@@ -532,7 +532,7 @@
 > **Big dreams of my own**  
 > 거창한 나만의 꿈 따위도 없지  
 >
-> **Happy with th? way things are**  
+> **Happy with the way things are**  
 > 지금 있는 그대로의 현실에 만족해  
 >
 > **Just leave me alone**  
@@ -1197,10 +1197,10 @@
 >
 
 **[Verse 3 Ladies / Verse 3 Ladies]**  
-> **These filtered cigarettes ar? new (so new)**  
+> **These filtered cigarettes are new (so new)**  
 > 새로 나온 이 필터 담배를 보라 (완전 최신형)  
 >
-> **And ev?n doctors say they're good for you**  
+> **And even doctors say they're good for you**  
 > 의사 선생님들도 건강에 아주 좋다고 추천하지요  
 >
 > **And there's no question**  
@@ -1340,13 +1340,13 @@
 > **What are you waitin' for?**  
 > 대체 뭘 망설이고 있는 거야?  
 >
-> **Pick yourself up?from?the floor**  
+> **Pick yourself up from the floor**  
 > 바닥에서 털고 툭툭 일어나야지  
 >
-> **If you?don't respect yourself**  
+> **If you don't respect yourself**  
 > 스스로를 존중하지 않는다면  
 >
-> **You won't get it?from no one else**  
+> **You won't get it from no one else**  
 > 그 누구도 널 존중해 주지 않는 법  
 >
 > **No shame in workin' hard**  
@@ -1382,13 +1382,13 @@
 > **You gotta get going or you're never gonna get there**  
 > 출발하지 않으면 목표에 절대 도달할 수 없어  
 >
-> **And once you g?t movin'**  
+> **And once you get movin'**  
 > 일단 발걸음을 떼기만 하면  
 >
 > **You'll find some way somehow**  
 > 어떻게든 길을 찾아내게 될 거야  
 >
-> **And it might as well b? right here right now**  
+> **And it might as well be right here right now**  
 > 그렇다면 바로 지금, 바로 여기서 시작하는 게 좋지 않겠어?  
 >
 > **Come on boy!**  
@@ -1785,15 +1785,15 @@
 > **(Marty exclaims) I...no. Actually they call me Marty...**  
 > (마티 당황하며 외친다) 전... 아니에요. 사실 사람들은 날 마티라고 부르는데...  
 >
-> **Oh, pleased to?meet?you?Calvin...Marty...Klein...**  
+> **Oh, pleased to meet you Calvin...Marty...Klein...**  
 > 어머, 만나서 반가워 캘빈... 마티... 클라인...  
 >
 
 **[로레인 베인스, 앙상블 / Lorraine Baines, Ensemble]**  
-> **Pretty baby, got?this funny feelin'**  
+> **Pretty baby, got this funny feelin'**  
 > 사랑스러운 그대, 묘한 기분이 차올라요  
 >
-> **Pretty?baby, I might need some healin'**  
+> **Pretty baby, I might need some healin'**  
 > 예쁜 그대, 어쩌면 치료가 필요할지도 몰라  
 >
 > **It's getting hotter and it's giving me the chills**  
@@ -1823,10 +1823,10 @@
 > **When I sit by your side (by your side)**  
 > 네 곁에 나란히 앉아 있을 때면 (네 곁에)  
 >
-> **I just can't d?scribe (can't describe)**  
+> **I just can't describe (can't describe)**  
 > 도저히 말로는 설명할 수가 없어 (설명 못 해)  
 >
-> **Feelin' th?se feelings**  
+> **Feelin' these feelings**  
 > 솟구쳐 오르는 이 감정들을  
 >
 > **I feel (Ah-ah-ah)**  
@@ -2925,7 +2925,7 @@
 > **I'm gonna find him**  
 > 내 손으로 놈을 찾아내서  
 >
-> **And wh?n I do (And when you do...)**  
+> **And when I do (And when you do...)**  
 > 덜미를 잡는 그 순간 (형님이 잡으시면...)  
 >
 > **I'm gonna remind him**  
@@ -2937,7 +2937,7 @@
 > **I'm gonna**  
 > 내가 아주  
 >
-> **Teach him a l?sson**  
+> **Teach him a lesson**  
 > 놈에게 뜨거운 맛을 보여주겠어  
 >
 > **That he'll always forget! ("Never forget"!)**  
@@ -3039,7 +3039,7 @@
 > **On the night that I go back in time, you collapse from plutonium radiation poisoning.**  
 > 제가 시간 여행을 떠나던 바로 그날 밤, 박사님은 플루토늄 방사능 피폭으로 쓰러지시게 됩니다.  
 >
-> **Pl?ase take whatev?r precautions are necessary to prevent this terrible disaster.**  
+> **Please take whatever precautions are necessary to prevent this terrible disaster.**  
 > 부디 이 끔찍한 재앙을 막을 수 있도록 어떤 예방 조치든 반드시 취해 주십시오.  
 >
 > **Your friend,**  
@@ -3309,10 +3309,10 @@
 > **(Hey, what are you doin'? Hey, place your arms around me!)**  
 > (이봐, 뭐 하는 거야? 어서 내 허리에 팔이나 둘러!)  
 >
-> **Leave m? alone! Stop it! George!**  
+> **Leave me alone! Stop it! George!**  
 > 날 내버려 둬요! 그만해요! 조지!  
 >
-> **(Com? on, Lorraine! Quit bein' such a square, huh?)**  
+> **(Come on, Lorraine! Quit bein' such a square, huh?)**  
 > (이러지 마, 로레인! 융통성 없이 굴지 말고 튕기지 마, 응?)  
 >
 > **Stop it! Let me go!**  
